@@ -1,8 +1,8 @@
 name: Generate metrics
 
 on:
-  schedule:
-    - cron: "30 18 * * *"
+  # Optional: the profile README does not currently use these images.
+  # Set a valid METRICS_TOKEN secret before running this workflow manually.
   workflow_dispatch:
 
 jobs:
